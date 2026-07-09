@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+dataset/
+food-101.zip
+*.pyc
+.ipynb_checkpoints/
